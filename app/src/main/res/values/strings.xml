@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GestureReply AI</string>
+    <string name="app_tagline">Hands-free WhatsApp replies via facial gestures</string>
+    <string name="notification_listener_label">GestureReply AI Listener</string>
+</resources>

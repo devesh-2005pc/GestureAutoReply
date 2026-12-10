@@ -1,0 +1,57 @@
+# Build outputs & caches
+.gradle/
+.kotlin/
+build/
+app/build/
+app/release/
+captures/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.hprof
+*.log
+
+# Local environment & signing secrets (NEVER commit)
+local.properties
+keystore.properties
+signing/
+*.jks
+*.keystore
+*.p12
+
+# IDE & OS
+.idea/
+*.iml
+.navigation/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Signing credentials - NEVER UPLOAD
+keystore.properties
+*.jks
+*.keystore
+signing/
+
+# Local Android configuration
+local.properties
+
+# Build files
+.gradle/
+**/build/
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
